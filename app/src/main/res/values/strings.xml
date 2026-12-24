@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تسبيح نور</string>
+    <string name="notification_channel_counter">عداد التسبيح المستمر</string>
+    <string name="notification_channel_counter_desc">إشعار دائم يعرض الذكر الحالي وعدد التسبيحات حتى عند إغلاق الشاشة</string>
+    <string name="notification_channel_milestones">تنبيهات الأهداف والمئات</string>
+    <string name="notification_channel_milestones_desc">إشعارات عند إتمام كل ١٠٠ ذكر أو الوصول للهدف المحدد</string>
+    <string name="nav_tasbih">التسبيح</string>
+    <string name="nav_adhkar">الأذكار</string>
+    <string name="nav_stats">الإحصائيات</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="action_start">ابدأ</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_resume">استكمال</string>
+    <string name="action_reset">تصفير</string>
+    <string name="action_stop">إيقاف</string>
+    <string name="status_counting">يعمل الآن</string>
+    <string name="status_paused">متوقف مؤقتاً</string>
+    <string name="status_idle">جاهز للبدء</string>
+    <string name="cd_toggle_pause">تبديل الإيقاف المؤقت والاستكمال</string>
+    <string name="cd_reset_counter">تصفير العداد الحالي</string>
+    <string name="cd_next_dhikr">الانتقال للذكر التالي</string>
+    <string name="cd_prev_dhikr">الانتقال للذكر السابق</string>
+    <string name="cd_bubble_toggle">إظهار أو إخفاء الفقاعة العائمة</string>
+    <string name="cd_open_app">فتح التطبيق</string>
+    <string name="cd_close_bubble">إغلاق الفقاعة العائمة</string>
+    <string name="cd_banner_art">زخرفة إسلامية هندسية بلون أخضر زيتوني وتركواز</string>
+</resources>

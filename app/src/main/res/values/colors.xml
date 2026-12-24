@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="warm_white_bg">#FFF7F2EA</color>
+    <color name="soft_sand">#FFEDE4D7</color>
+    <color name="forest_black_green">#FF13241C</color>
+    <color name="turquoise_accent">#FF0E9B93</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

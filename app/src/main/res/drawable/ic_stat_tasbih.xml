@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Top highlighted tasbih bead -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,2.2a1.8,1.8 0,1 0,0 3.6a1.8,1.8 0,1 0,0 -3.6z" />
+    <!-- Outer bead dots -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M16.9,4.3a1.25,1.25 0,1 0,0 2.5a1.25,1.25 0,1 0,0 -2.5zM19.8,8.3a1.25,1.25 0,1 0,0 2.5a1.25,1.25 0,1 0,0 -2.5zM19.8,13.2a1.25,1.25 0,1 0,0 2.5a1.25,1.25 0,1 0,0 -2.5zM16.9,17.2a1.25,1.25 0,1 0,0 2.5a1.25,1.25 0,1 0,0 -2.5zM12,19.1a1.25,1.25 0,1 0,0 2.5a1.25,1.25 0,1 0,0 -2.5zM7.1,17.2a1.25,1.25 0,1 0,0 2.5a1.25,1.25 0,1 0,0 -2.5zM4.2,13.2a1.25,1.25 0,1 0,0 2.5a1.25,1.25 0,1 0,0 -2.5zM4.2,8.3a1.25,1.25 0,1 0,0 2.5a1.25,1.25 0,1 0,0 -2.5zM7.1,4.3a1.25,1.25 0,1 0,0 2.5a1.25,1.25 0,1 0,0 -2.5z" />
+    <!-- Inner crescent silhouette -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M13.5,8.0a4.6,4.6 0,1 0,2.7 7.6a3.7,3.7 0,1 1,-2.7 -7.6z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "تسبيح نور",
+  "description": "عداد تسبيح بدون لمس يعمل في الخلفية مع فقاعة عائمة وإشعار دائم وإحصائيات لكل ذكر وتنبيهات صوتية مميزة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
